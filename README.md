@@ -19,5 +19,4 @@
      - Use Yup for validation schema (e.g., required fields, regex for mobile, email format).
 9. Test the form
      - Run with npm run dev.
-     - Run with npm run dev.
 10. Deploy ( GitHub Pages / Vercel)
